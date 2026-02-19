@@ -1,0 +1,177 @@
+/* Reset some default spacing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Header ===== */
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header p {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    margin-left: 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+nav button:hover {
+    text-decoration: underline;
+}
+
+/* ===== Main Layout ===== */
+
+main {
+    padding: 20px;
+}
+
+h1 {
+    margin: 20px 0;
+}
+
+/* ===== Toggle Area ===== */
+
+#showArea {
+    margin-bottom: 20px;
+}
+
+#toggleButtons {
+    margin-bottom: 15px;
+}
+
+#toggleButtons button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* ===== Forms ===== */
+
+form {
+    background-color: #f4f4f4;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.formRow {
+    margin-bottom: 12px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+}
+
+textarea {
+    height: 80px;
+}
+
+form button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* ===== Articles ===== */
+
+#articleList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+article {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #fafafa;
+    transition: transform 0.2s ease;
+}
+
+article:hover {
+    transform: translateY(-3px);
+}
+
+/* ===== Article Types ===== */
+
+.opinion {
+    border-left: 6px solid #2b7cff;
+}
+
+.recipe {
+    border-left: 6px solid #28a745;
+}
+
+.update {
+    border-left: 6px solid #ff9800;
+}
+
+/* ===== Marker Label ===== */
+
+.marker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: white;
+}
+
+.opinion .marker {
+    background-color: #2b7cff;
+}
+
+.recipe .marker {
+    background-color: #28a745;
+}
+
+.update .marker {
+    background-color: #ff9800;
+}
+
+/* ===== Links ===== */
+
+article a {
+    color: #2b7cff;
+    text-decoration: none;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Responsive Layout ===== */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    #toggleButtons button {
+        display: block;
+        margin-bottom: 10px;
+    }
+}
