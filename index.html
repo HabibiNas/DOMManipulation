@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Recent Journal Articles</title>
+        <link rel="stylesheet" href="10_css.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="articles.js" defer></script>
+    </head>
+
+    <body>
+
+        <header>
+            <p>MyBlog.com</p>
+
+            <nav>
+                <button href="recent.html">Recent Articles</button>
+                <button href="services.html">Services</button>
+                <button href="mission.html">Mission</button>
+                <button href="about.html">About Us</button>
+            </nav>
+        </header>
+
+        <main>
+
+            <div id="showArea">
+
+                <div id="toggleButtons">
+                    <button onclick="showFilter()" id="filterButton" type="button">Filter Articles</button>
+                    <button onclick="showAddNew()" id="addButton" type="button">Add New Article</button>
+                </div>
+
+
+                <form id="newContent">
+                    <h2 class="formRow">Add New Article</h2>
+
+                    <div class="formRow">
+                        <label for="inputHeader">Title:</label>
+                        <input type="text" id="inputHeader" />
+                    </div>
+
+                    <div class="formRow">
+                        <p>Type:</p>
+
+                        <label for="opinionRadio">
+                            <input type="radio" id="opinionRadio" name="articleType" />
+                            Opinion
+                        </label>
+
+                        <label for="recipeRadio">
+                            <input type="radio" id="recipeRadio" name="articleType" />
+                            Recipe
+                        </label>
+
+                        <label for="lifeRadio">
+                            <input type="radio" id="lifeRadio" name="articleType" />
+                            Life Update
+                        </label>
+                    </div>
+
+                    <div class="formRow">
+                        <label for="inputArticle">Text:</label>
+                        <textarea id="inputArticle"></textarea>
+                    </div>
+
+                    <div class="formRow">
+                        <button onclick="addNewArticle()" type="button">Add New Article</button>
+                    </div>
+                </form>
+
+
+                <form id="filterContent">
+                    <h2>Filter by Article Type</h2>
+
+                    <label for="opinionCheckbox">
+                        Opinion
+                        <input onclick="filterArticles()" type="checkbox" id="opinionCheckbox" checked />
+                    </label>
+
+                    <label for="recipeCheckbox">
+                        Recipe
+                        <input onclick="filterArticles()" type="checkbox" id="recipeCheckbox" checked />
+                    </label>
+
+                    <label for="updateCheckbox">
+                        Update
+                        <input onclick="filterArticles()" type="checkbox" id="updateCheckbox" checked />
+                    </label>
+                </form>
+
+            </div>
+
+
+            <h1>Recent Journal Articles</h1>
+
+            <section id="articleList">
+
+                <article class="opinion">
+                    <span class="marker">Opinion</span>
+                    <h2>Article 1</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque eros magna, efficitur a facilisis id, venenatis in elit. Nulla dignissim metus ac auctor. Integer venenatis pretium mauris id ultrices. Duis sagittis velit eget erat hendrerit, ut lobortis libero mollis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed molestie vehicula quam, non accumsan odio pulvinar ac. Quisque placerat, lorem sed mattis rhoncus, purus tortor, sed viverra turpis orci in neque. Fusce ullamcorper euismod felis tincidunt vehicula. Quisque id dui tincidunt, proin tortor id, mattis quam. Donec et feugiat ipsum. Morbi sapien leo, mattis quis magna eget, vehicula tempus mauris.
+                    </p>
+                    <p><a href="moreDetails.html">Read more...</a></p>
+                </article>
+
+                <article class="opinion">
+                    <span class="marker">Opinion</span>
+                    <h2>Article 2</h2>
+                    <p>
+                        Sed sed neque eget justo venenatis rutrum vitae quis ante. Sed ut iaculis dui. Nam commodo nisi diam et arcu ipsum. Praesent porta eu nisi a malesuada. Nunc cursus facilisis ligula, in porttitor nisi pulvinar ultrices. Pellentesque consectetur venenatis ex, non lacinia metus lobortis vel. Cras dui urna, lobortis non ante quis, tristique egestas ex. Fusce ornare, neque in interdum condimentum, justo magna accumsan nunc, vitae feugiat elit tincidunt odio. In hac habitasse platea dictumst. Sed id magna feugiat, condimentum velit venenatis, tempor quam. Pellentesque mattis scelerisque turpis efficitur blandit ullamcorper. Cras eu metus hendrerit egestas arcu non aliquet elit. Integer nulla nibh, rhoncus eu mauris aliquet eros eleifend, ac gravida turpis viverra. Cras lacinia leo a purus sagittis, nec commodo felis volutpat
+                    </p>
+                    <p><a href="moreDetails.html">Read more...</a></p>
+                </article>
+
+                <article class="opinion">
+                    <span class="marker">Opinion</span>
+                    <h2>Article 9</h2>
+                    <p>
+                        Sed et augue nec turpis condimentum vulputate. Donec tincidunt, turpis dapibus viverra vehicula, dui lectus gravida justo, et rhoncus arcu ante in augue. Vivamus odio dolor, eleifend non mi venenatis, cursus suscipit diam. Curabitur sodales orci fringilla, tempor neque at, commodo turpis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec venenatis elit vitae posuere congue. Morbi ac pretium magna. Phasellus blandit sem ac sollicitudin porttitor. In ut diam non libero mattis volutpat. Nam porta condimentum lacus a venenatis. Donec accumsan ultrices purus. Interdum et malesuada fames ac ante ipsum primis in faucibus.
+                    </p>
+                    <p><a href="moreDetails.html">Read more...</a></p>
+                </article>
+
+                <article class="opinion">
+                    <span class="marker">Opinion</span>
+                    <h2>Article 10</h2>
+                    <p>
+                        Sed erat elit. maximus ut ullamcorper vitae. mattis vel ante. Donec tempor sodales consectetur. Praesent cursus tempor lacinia. Vivamus scelerisque, felis ac placerat rutrum, leo augue rhoncus nulla, vel vestibulum elit odio id neque. Nullam volutpat id mauris ut aliquet. Suspendisse eu rhoncus sapien. Nullam eget elit eros. Donec eu consequat lectus. Sed lectus ipsum, euismod sit amet ex ut, faucibus aliquet lacus. Ut quis commodo ipsum. Fusce eleifend faucibus convallis. Sed viverra ex rutrum, gravida neque at, commodo turpis. Morbi eget turpis non sapien tincidunt rhoncus a et est.
+                    </p>
+                    <p><a href="moreDetails.html">Read more...</a></p>
+                </article>
+
+                <article class="recipe">
+                    <span class="marker">Recipe</span>
+                    <h2>Article 3</h2>
+                    <p>
+                        Vivamus lectus ante, venenatis sed placerat id, pretium a est. Nulla facilisi. Curabitur vestibulum malesuada lectus, nec gravida nibh blandit ultrices. Curabitur eleifend neque eget volutpat lacinia. Donec dictum luctus pharetra. Vestibulum et mi quis tortor congue suscipit non at libero. Sed accumsan blandit ex vitae tempor. Nunc vel ligula sapien. Pellentesque sit amet justo nec augue gravida pellentesque. Sed eget consectetur elit. Maecenas et nunc sed ligula pellentesque blandit id nec risus. Duis posuere nisi nibh, fringilla aliquet neque luctus ullamcorper.
+                    </p>
+                    <p><a href="moreDetails.html">Read more...</a></p>
+                </article>
+
+                <article class="recipe">
+                    <span class="marker">Recipe</span>
+                    <h2>Article 6</h2>
+                    <p>
+                        Phasellus nunc sapien, dignissim in magna id, egestas condimentum erat. Fusce a consectetur velit, ac iaculis nisi. Pellentesque volutpat mi non arcu sodales, id euismod sem pulvinar. Curabitur id mauris et metus faucibus aliquam ac eget arcu. Sed tristique bibendum sem, sed convallis erat. Proin hendrerit lorem ac aliquam pellentesque. Vestibulum odio nibh, consequat pharetra seget eu, fringilla enim ipsum. Phasellus scelerisque turpis eget tristique enim mattis eleifend. In hac habitasse platea dictumst. Sed id magna feugiat, condimentum velit venenatis, tempor quam. Pellentesque mattis non aliquet elit. Integer nulla nibh, rhoncus eu mauris aliquet eros eleifend, ac gravida turpis viverra. Maecenas rhoncus neque in interdum condimentum. Aenean pharetra tempor nisi vel sodales.
+                    </p>
+                    <p><a href="moreDetails.html">Read more...</a></p>
+                </article>
+
+                <article class="recipe">
+                    <span class="marker">Recipe</span>
+                    <h2>Article 7</h2>
+                    <p>
+                        Mauris tempus ligula euismod massa commodo vehicula. Praesent euismod feugiat posuere. Etiam convallis tellus quis eleifend pulvinar. Nullam tempor turpis tincidunt sagittis suscipit, velit enim iaculis leo, nec egestas sapien erat. Etiam ullamcorper, ipsum vitae venenatis dapibus, neque elit ultricies turpis non suscipit, lorem erat eget dolor. Proin massa odio, consectetur a ipsum scelerisque, pulvinar quis risus. Proin vitae massa odio et molestie dolor.
+                    </p>
+                    <p><a href="moreDetails.html">Read more...</a></p>
+                </article>
+
+            </section>
+
+        </main>
+
+    </body>
+</html>
